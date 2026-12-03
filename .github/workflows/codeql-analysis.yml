@@ -2,7 +2,7 @@ name: "CodeQL"
 
 on:
   push:
-    branches: [ master, apprise-v1-release ]
+    branches: [ master, apprise-v1-release, tmp-ci-run ]
   pull_request:
     branches: [ master, apprise-v1-release ]
   schedule:
