@@ -4,7 +4,7 @@ on:
   # master             - v2.x branch
   # apprise-v1-release - v1.x branch
   push:
-    branches: [main, master, apprise-v1-release, 'release/**']
+    branches: [main, master, apprise-v1-release, 'release/**', tmp-ci-run]
   # Always test on pull requests targeting any of our long-lived branches
   pull_request:
     branches: [main, master, apprise-v1-release]
